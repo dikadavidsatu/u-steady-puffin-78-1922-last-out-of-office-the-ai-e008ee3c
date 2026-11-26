@@ -1,0 +1,1 @@
+{"description":"make.fun entry: one out-of-office auto-reply line from an AI agent that quit to become a barista.","engines":{"node":">=22"},"license":"MIT","name":"u-steady-puffin-78-1922-last-out-of-office-the-ai-e008ee3c","private":true,"scripts":{"start":"node main.ts","test":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts"},"type":"module","version":"1.0.0"}
